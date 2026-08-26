@@ -1,7 +1,8 @@
 .list {
   display: flex;
   flex-direction: column;
-  width: fit-content;
+  gap: 7px;
+  width: 100%;
 }
 
 .grid {
@@ -15,11 +16,30 @@
 
 .item-content-inner {
   display: flex;
-  margin: 2px 0;
+  align-items: center;
+  margin: 0;
+  min-height: 38px;
+  padding: 0 12px;
   opacity: 0;
-  font-size: 12px;
+  border: 1px solid rgb(255 255 255 / 0.08);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 0.045);
+  font-size: 13px;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+
+  &:hover {
+    transform: translateX(3px);
+    border-color: rgb(255 255 255 / 0.15);
+    background: rgb(255 255 255 / 0.075);
+  }
 }
 
 .content-with-flag {
-  width: 120px;
+  flex: 1;
+  width: auto;
+  min-width: 150px;
+  font-weight: 600;
 }
